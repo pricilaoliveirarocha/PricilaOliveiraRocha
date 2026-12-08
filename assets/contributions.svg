@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="contributions-title contributions-description">
   <title id="contributions-title">pricilaoliveirarocha GitHub contributions</title>
-  <desc id="contributions-description">Dynamic animated contribution calendar with 582 contributions, a current streak of 4 days and a longest streak of 11 days.</desc>
+  <desc id="contributions-description">Dynamic animated contribution calendar with 670 contributions, a current streak of 6 days and a longest streak of 11 days.</desc>
   <defs>
     <!-- MASTER TIMELINE: all looping effects use an 8-second cycle. -->
     <!-- EDIT COLORS HERE: contribution levels follow the reference pink scale. -->
@@ -414,24 +414,25 @@
     <rect x="888.2" y="112" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-11-17: 4 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.64s" dur=".55s" fill="freeze"/></rect>
     <rect x="888.2" y="128" width="12.0" height="12.0" rx="2.5" fill="#A30D55" opacity="0"><title>2026-11-18: 42 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.65s" dur=".55s" fill="freeze"/></rect>
     <rect x="888.2" y="144" width="12.0" height="12.0" rx="2.5" fill="#FF10F0" opacity="0" filter="url(#cellGlow)"><title>2026-11-19: 85 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.65s" dur=".55s" fill="freeze"/></rect>
-    <rect x="888.2" y="160" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-11-20: 6 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.66s" dur=".55s" fill="freeze"/></rect>
-    <rect x="888.2" y="176" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-11-21: 6 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.66s" dur=".55s" fill="freeze"/></rect>
+    <rect x="888.2" y="160" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-11-20: 5 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.66s" dur=".55s" fill="freeze"/></rect>
+    <rect x="888.2" y="176" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-11-21: 5 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.66s" dur=".55s" fill="freeze"/></rect>
     <rect x="904.8" y="80" width="12.0" height="12.0" rx="2.5" fill="#161B22" opacity="0"><title>2026-11-22: 0 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.65s" dur=".55s" fill="freeze"/></rect>
-    <rect x="904.8" y="96" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-11-23: 7 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.66s" dur=".55s" fill="freeze"/></rect>
-    <rect x="904.8" y="112" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-11-24: 1 contribution</title><animate attributeName="opacity" from="0" to="1" begin="1.66s" dur=".55s" fill="freeze"/></rect>
-    <rect x="904.8" y="128" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-11-25: 3 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.67s" dur=".55s" fill="freeze"/></rect>
-    <rect x="904.8" y="144" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-11-26: 5 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.67s" dur=".55s" fill="freeze"/></rect>
+    <rect x="904.8" y="96" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-11-23: 5 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.66s" dur=".55s" fill="freeze"/></rect>
+    <rect x="904.8" y="112" width="12.0" height="12.0" rx="2.5" fill="#161B22" opacity="0"><title>2026-11-24: 0 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.66s" dur=".55s" fill="freeze"/></rect>
+    <rect x="904.8" y="128" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-11-25: 4 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.67s" dur=".55s" fill="freeze"/></rect>
+    <rect x="904.8" y="144" width="12.0" height="12.0" rx="2.5" fill="#161B22" opacity="0"><title>2026-11-26: 0 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.67s" dur=".55s" fill="freeze"/></rect>
     <rect x="904.8" y="160" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-11-27: 6 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.68s" dur=".55s" fill="freeze"/></rect>
     <rect x="904.8" y="176" width="12.0" height="12.0" rx="2.5" fill="#161B22" opacity="0"><title>2026-11-28: 0 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.69s" dur=".55s" fill="freeze"/></rect>
     <rect x="921.4" y="80" width="12.0" height="12.0" rx="2.5" fill="#161B22" opacity="0"><title>2026-11-29: 0 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.67s" dur=".55s" fill="freeze"/></rect>
-    <rect x="921.4" y="96" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-11-30: 5 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.68s" dur=".55s" fill="freeze"/></rect>
+    <rect x="921.4" y="96" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-11-30: 4 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.68s" dur=".55s" fill="freeze"/></rect>
     <rect x="921.4" y="112" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-12-01: 5 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.68s" dur=".55s" fill="freeze"/></rect>
     <rect x="921.4" y="128" width="12.0" height="12.0" rx="2.5" fill="#161B22" opacity="0"><title>2026-12-02: 0 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.69s" dur=".55s" fill="freeze"/></rect>
     <rect x="921.4" y="144" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-12-03: 6 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.70s" dur=".55s" fill="freeze"/></rect>
     <rect x="921.4" y="160" width="12.0" height="12.0" rx="2.5" fill="#A30D55" opacity="0"><title>2026-12-04: 35 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.70s" dur=".55s" fill="freeze"/></rect>
     <rect x="921.4" y="176" width="12.0" height="12.0" rx="2.5" fill="#A30D55" opacity="0"><title>2026-12-05: 30 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.71s" dur=".55s" fill="freeze"/></rect>
     <rect x="938.0" y="80" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-12-06: 15 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.69s" dur=".55s" fill="freeze"/></rect>
-    <rect x="938.0" y="96" width="12.0" height="12.0" rx="2.5" fill="#161B22" opacity="0"><title>2026-12-07: 0 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.70s" dur=".55s" fill="freeze"/></rect>
+    <rect x="938.0" y="96" width="12.0" height="12.0" rx="2.5" fill="#FF10F0" opacity="0" filter="url(#cellGlow)"><title>2026-12-07: 82 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.70s" dur=".55s" fill="freeze"/></rect>
+    <rect x="938.0" y="112" width="12.0" height="12.0" rx="2.5" fill="#57102E" opacity="0"><title>2026-12-08: 16 contributions</title><animate attributeName="opacity" from="0" to="1" begin="1.71s" dur=".55s" fill="freeze"/></rect>
   </g>
 
   <!-- LEFT-TO-RIGHT REVEAL, played once. -->
@@ -444,8 +445,8 @@
 
   <!-- REAL METRICS: no placeholder or simulated values. -->
   <text x="54" y="233" fill="#B7BDC8" font-family="Consolas,Menlo,monospace" font-size="11.5">
-    <tspan fill="#53E3FF" font-weight="700">582</tspan> contributions
-    <tspan dx="12">· current streak </tspan><tspan fill="#53E3FF" font-weight="700">4</tspan>
+    <tspan fill="#53E3FF" font-weight="700">670</tspan> contributions
+    <tspan dx="12">· current streak </tspan><tspan fill="#53E3FF" font-weight="700">6</tspan>
     <tspan dx="12">· longest streak </tspan><tspan fill="#53E3FF" font-weight="700">11</tspan>
     <tspan dx="12">· daily record </tspan><tspan fill="#53E3FF" font-weight="700">85</tspan>
   </text>
